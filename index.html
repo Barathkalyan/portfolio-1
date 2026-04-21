@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="T Barathkalyan — Full Stack Developer & AI Enthusiast. B.Tech CSE @ SRM IST. Building scalable web apps and AI-driven solutions." />
+  <meta name="keywords" content="Barathkalyan, Full Stack Developer, AI, React, Python, Portfolio, SRM IST" />
+  <meta property="og:title" content="T Barathkalyan | Full Stack Developer" />
+  <meta property="og:description"
+    content="Passionate about building scalable web apps, AI-driven solutions, and solving real-world problems." />
+  <title>T Barathkalyan | Full Stack Developer & AI Enthusiast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="dark-theme">
+
+  <!-- Particle Canvas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">BK<span class="accent">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-sun" id="theme-icon"></i>
+        </button>
+        <a href="assets/resume.pdf" download class="btn-resume">Resume <i class="fas fa-download"></i></a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-container">
+      <div class="hero-text" data-aos="fade-right">
+        <div class="hero-badge">👋 Open to opportunities</div>
+        <h1 class="hero-name">T Barathkalyan</h1>
+        <p class="hero-tagline">Full Stack Developer <span class="accent">|</span> AI Enthusiast <span
+            class="accent">|</span> Building Impactful Systems</p>
+        <p class="hero-intro">Passionate about crafting scalable web applications, AI-driven solutions, and solving
+          problems that actually matter — from mental health to accessibility.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">View Projects <i class="fas fa-arrow-right"></i></a>
+          <a href="assets/resume.pdf" download class="btn-secondary">Download Resume <i class="fas fa-download"></i></a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">9.50</span><span class="stat-label">GPA</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Projects</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">2</span><span class="stat-label">Internships</span></div>
+        </div>
+      </div>
+      <div class="hero-image" data-aos="fade-left">
+        <div class="image-glow"></div>
+        <div class="profile-ring">
+          <img src="assets/profile.png" alt="T Barathkalyan" id="profile-img" />
+        </div>
+        <div class="floating-badge badge-1"><i class="fab fa-react"></i> React</div>
+        <div class="floating-badge badge-2"><i class="fab fa-python"></i> Python</div>
+        <div class="floating-badge badge-3"><i class="fas fa-brain"></i> AI/ML</div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <div class="scroll-dot"></div>
+    </a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">About Me</span>
+        <h2>More than just a developer</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text" data-aos="fade-right">
+          <p>Hey! I'm Barath — a final-year Computer Science student at <strong>SRM Institute of Science and
+              Technology</strong>, where I'm maintaining a <strong>9.50 GPA</strong> while building things that actually
+            get used.</p>
+          <p>My work sits at the intersection of <strong>full-stack development</strong> and <strong>AI
+              systems</strong>. I'm not just interested in writing clean code — I want the code to solve something real.
+            Whether it's a mental health platform that tracks emotions, an accessibility app that connects volunteers,
+            or an offline AI system that works without the cloud.</p>
+          <p>I've interned at <strong>Palmyra Labs</strong> and <strong>Larsen & Toubro</strong>, which gave me a solid
+            sense of what production-grade engineering looks like. Now I'm looking to join a team where I can ship fast
+            and build something people care about.</p>
+          <div class="about-tags">
+            <span class="tag"><i class="fas fa-graduation-cap"></i> B.Tech CSE @ SRM IST</span>
+            <span class="tag"><i class="fas fa-map-marker-alt"></i> Chennai, India</span>
+            <span class="tag"><i class="fas fa-code"></i> Full Stack + AI</span>
+            <span class="tag"><i class="fas fa-heart"></i> Impact-driven</span>
+          </div>
+        </div>
+        <div class="about-card-grid" data-aos="fade-left">
+          <div class="about-card">
+            <div class="about-card-icon"><i class="fas fa-rocket"></i></div>
+            <h4>Fast Learner</h4>
+            <p>Picked up new stacks and shipped production features within weeks at both internships.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon"><i class="fas fa-layer-group"></i></div>
+            <h4>Full Stack</h4>
+            <p>Comfortable across the entire stack — React frontends, Python backends, database design.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon"><i class="fas fa-brain"></i></div>
+            <h4>AI Focused</h4>
+            <p>Actively integrating LLMs, transformers, and vector search into practical applications.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon"><i class="fas fa-users"></i></div>
+            <h4>Impact Driven</h4>
+            <p>Every project I build targets a real problem — mental health, accessibility, or knowledge access.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Experience</span>
+        <h2>Where I've worked</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div class="timeline-company-logo palmyra-logo"><i class="fas fa-code"></i></div>
+              <div>
+                <h3>Full Stack Developer Intern</h3>
+                <span class="company-name">Palmyra Labs</span>
+              </div>
+              <span class="timeline-date">2024</span>
+            </div>
+            <ul class="timeline-points">
+              <li>Built responsive UI components using <strong>React</strong> and <strong>Tailwind CSS</strong> for
+                client-facing dashboards.</li>
+              <li>Integrated <strong>Supabase</strong> for real-time data sync and authentication flows.</li>
+              <li>Achieved a <strong class="accent">40% performance improvement</strong> through code splitting, lazy
+                loading, and query optimization.</li>
+              <li>Collaborated in an agile team, participating in sprint planning and code reviews.</li>
+            </ul>
+            <div class="timeline-tech">
+              <span>React</span><span>Tailwind CSS</span><span>Supabase</span><span>TypeScript</span><span>Next
+                JS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div class="timeline-company-logo lt-logo"><i class="fas fa-industry"></i></div>
+              <div>
+                <h3>Data Engineer Intern</h3>
+                <span class="company-name">Larsen & Toubro</span>
+              </div>
+              <span class="timeline-date">2024</span>
+            </div>
+            <ul class="timeline-points">
+              <li>Developed automated <strong>Python + Pandas</strong> data pipelines to process large-scale industrial
+                datasets.</li>
+              <li>Performed <strong>EDA</strong> and created visualization dashboards to surface actionable insights for
+                the ops team.</li>
+              <li>Reduced manual reporting time significantly through pipeline automation.</li>
+            </ul>
+            <div class="timeline-tech">
+              <span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Data
+                Engineering</span><span>Seaborn</span><span>ML Models</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Projects</span>
+        <h2>Things I've built</h2>
+        <p class="section-sub">Production-level projects solving real problems.</p>
+      </div>
+      <div class="projects-grid">
+
+        <!-- NeuroAid -->
+        <div class="project-card featured" data-aos="fade-up">
+          <div class="project-badge">Flagship Project</div>
+          <div class="project-img">
+            <img src="assets/neuroaid.png" alt="NeuroAid Mental Health Platform" />
+            <div class="project-overlay">
+              <a href="https://github.com/tbarathkalyan" target="_blank" class="overlay-btn"><i
+                  class="fab fa-github"></i> Code</a>
+              <a href="#" class="overlay-btn"><i class="fas fa-external-link-alt"></i> Live</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>NeuroAid</h3>
+            <p>A full-stack mental health platform that uses <strong>Hugging Face</strong> emotion analysis to track
+              mood patterns and integrates with <strong>Spotify</strong> to curate therapeutic playlists based on
+              emotional state.</p>
+            <div class="project-metrics">
+              <div class="metric"><span class="metric-val">40%</span><span class="metric-label">Mood tracking
+                  improvement</span></div>
+              <div class="metric"><span class="metric-val">35%</span><span class="metric-label">Engagement
+                  increase</span></div>
+            </div>
+            <div class="project-stack">
+              <span>React</span><span>Flask</span><span>Hugging Face</span><span>Spotify API</span><span>Supabase</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/tbarathkalyan" target="_blank" class="project-link"><i
+                  class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="project-link primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- InclusiCity -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-img inclusicity-img">
+            <div class="project-img-placeholder inclusicity">
+              <i class="fas fa-city"></i>
+              <span>InclusiCity</span>
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/tbarathkalyan" target="_blank" class="overlay-btn"><i
+                  class="fab fa-github"></i> Code</a>
+              <a href="#" class="overlay-btn"><i class="fas fa-external-link-alt"></i> Live</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>InclusiCity</h3>
+            <p>An accessibility and volunteer coordination platform with <strong>JWT-based RBAC</strong>, real-time SOS
+              alerts, and live chat via <strong>Socket.IO</strong>. Includes an admin verification workflow for trusted
+              volunteer onboarding.</p>
+            <div class="project-stack">
+              <span>React</span><span>Node.js</span><span>Socket.IO</span><span>JWT</span><span>MongoDB</span><span>Redis</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/tbarathkalyan" target="_blank" class="project-link"><i
+                  class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="project-link primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Offline RAG -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-img">
+            <div class="project-img-placeholder rag">
+              <i class="fas fa-robot"></i>
+              <span>Offline RAG</span>
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/tbarathkalyan" target="_blank" class="overlay-btn"><i
+                  class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Offline RAG System</h3>
+            <p>A fully local <strong>Retrieval-Augmented Generation</strong> pipeline using FastAPI, FAISS vector
+              search, and Hugging Face Transformers. No cloud dependency — runs entirely on-device for private document
+              Q&A.</p>
+            <div class="project-stack">
+              <span>FastAPI</span><span>FAISS</span><span>Transformers</span><span>Python</span><span>LangChain</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/tbarathkalyan" target="_blank" class="project-link"><i
+                  class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Skills</span>
+        <h2>My Toolkit</h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- Languages -->
+        <div class="skill-group" data-aos="fade-up">
+          <h4><i class="fas fa-code"></i> Languages</h4>
+          <div class="skill-badges">
+            <span class="skill-badge"><i class="devicon-c-plain"></i> C</span>
+            <span class="skill-badge">C++</span>
+            <span class="skill-badge"><i class="fab fa-java"></i> Java</span>
+            <span class="skill-badge"><i class="fab fa-python"></i> Python</span>
+            <span class="skill-badge"><i class="fab fa-js"></i> JavaScript</span>
+          </div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="50">
+          <h4><i class="fas fa-laptop-code"></i> Frontend</h4>
+          <div class="skill-badges">
+            <span class="skill-badge"><i class="fab fa-react"></i> React</span>
+            <span class="skill-badge"><i class="fab fa-html5"></i> HTML</span>
+            <span class="skill-badge"><i class="fab fa-css3-alt"></i> CSS</span>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="100">
+          <h4><i class="fas fa-server"></i> Backend</h4>
+          <div class="skill-badges">
+            <span class="skill-badge">Flask</span>
+            <span class="skill-badge"><i class="fab fa-node-js"></i> Node.js</span>
+            <span class="skill-badge">REST APIs</span>
+          </div>
+        </div>
+
+        <!-- Databases -->
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="150">
+          <h4><i class="fas fa-database"></i> Databases</h4>
+          <div class="skill-badges">
+            <span class="skill-badge">MongoDB</span>
+            <span class="skill-badge">MySQL</span>
+            <span class="skill-badge">PostgreSQL</span>
+            <span class="skill-badge">Supabase</span>
+          </div>
+        </div>
+
+        <!-- AI / ML -->
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="200">
+          <h4><i class="fas fa-brain"></i> AI / ML & LLMs</h4>
+          <div class="skill-badges">
+            <span class="skill-badge">PyTorch</span>
+            <span class="skill-badge">TensorFlow</span>
+            <span class="skill-badge">Hugging Face</span>
+            <span class="skill-badge">LangChain</span>
+            <span class="skill-badge">FAISS</span>
+          </div>
+        </div>
+
+        <!-- Tools & DevOps -->
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="250">
+          <h4><i class="fas fa-tools"></i> Tools & DevOps</h4>
+          <div class="skill-badges">
+            <span class="skill-badge"><i class="fab fa-docker"></i> Docker</span>
+            <span class="skill-badge"><i class="fab fa-git-alt"></i> Git</span>
+            <span class="skill-badge">Postman</span>
+            <span class="skill-badge">JWT</span>
+            <span class="skill-badge">Celery</span>
+            <span class="skill-badge">Socket.IO</span>
+          </div>
+        </div>
+
+        <!-- Specializations -->
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="300">
+          <h4><i class="fas fa-star"></i> Specializations</h4>
+          <div class="skill-badges">
+            <span class="skill-badge">RAG Systems</span>
+            <span class="skill-badge">Real-time Applications</span>
+            <span class="skill-badge">Authentication Systems</span>
+            <span class="skill-badge">API Integration</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements" class="section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Highlights</span>
+        <h2>By the numbers</h2>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card" data-aos="zoom-in">
+          <div class="achievement-icon"><i class="fas fa-star"></i></div>
+          <div class="achievement-num">9.50</div>
+          <div class="achievement-label">CGPA at SRM IST</div>
+        </div>
+        <div class="achievement-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="achievement-icon"><i class="fas fa-rocket"></i></div>
+          <div class="achievement-num">7+</div>
+          <div class="achievement-label">Production-level Projects</div>
+        </div>
+        <div class="achievement-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="achievement-icon"><i class="fas fa-briefcase"></i></div>
+          <div class="achievement-num">2</div>
+          <div class="achievement-label">Industry Internships</div>
+        </div>
+        <div class="achievement-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="achievement-icon"><i class="fas fa-layer-group"></i></div>
+          <div class="achievement-num">15+</div>
+          <div class="achievement-label">Technologies Mastered</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Contact</span>
+        <h2>Let's build something great</h2>
+        <p class="section-sub">I'm actively looking for full-time roles and internships. My inbox is always open.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:tbarathkalyan@gmail.com" class="contact-value">tbarathkalyan@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+919489714010" class="contact-value">+91 9489714010</a>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/tbarathkalyan" target="_blank" class="social-btn github"><i
+                class="fab fa-github"></i> GitHub</a>
+            <a href="https://linkedin.com/in/tbarathkalyan" target="_blank" class="social-btn linkedin"><i
+                class="fab fa-linkedin"></i> LinkedIn</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form" data-aos="fade-left">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="What's on your mind?" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width" id="send-btn">
+            Send Message <i class="fas fa-paper-plane"></i>
+          </button>
+          <p class="form-success" id="form-success">✅ Message sent! I'll get back to you soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="container">
+      <p>Built with <span class="heart">❤️</span> by Barath &nbsp;·&nbsp; <a
+          href="mailto:tbarathkalyan@gmail.com">tbarathkalyan@gmail.com</a></p>
+      <p class="footer-copy">© 2025 T Barathkalyan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
